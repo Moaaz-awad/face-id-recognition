@@ -1,0 +1,5 @@
+persons/
+trainer.yml
+names.pkl
+__pycache__/
+*.pyc
