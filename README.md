@@ -22,7 +22,7 @@ Built as a smart-home access module: the recognition loop runs continuously and 
 
 `2_train_model.py` prints accuracy, the confidence RMSE, a confusion matrix and a classification report, and saves a plot of the confusion matrix next to the confidence distribution.
 
-![Confusion matrix and confidence distribution](assets/metrics.png)
+![Confusion matrix and confidence distribution](evaluation.png)
 
 The reported accuracy was measured on a **single enrolled subject**, so it demonstrates that the pipeline works end to end; it is not a measure of how well the system separates different people. With more than one enrolled person the interesting numbers are the off-diagonal confusion matrix cells and where the confidence distributions of different identities overlap.
 
